@@ -1,0 +1,19 @@
+node_modules/
+.expo/
+dist/
+web-build/
+*.log
+.DS_Store
+
+# Env
+.env
+.env.local
+.env.*.local
+
+# Native
+ios/
+android/
+
+# IDE
+.vscode/
+.idea/
